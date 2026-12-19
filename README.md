@@ -37,6 +37,7 @@
     
 〰️〰️〰️〰️〰️〰️〰️〰️〰️〰️〰️〰️〰️〰️〰️〰️
 ### Recent Blogs:
+ - [Why Returning 422 on Webhooks is an Anti-Pattern: Building a Resilient Dead-Letter Queue](https://medium.com/@ankushmehra.dev/why-returning-422-on-webhooks-is-an-anti-pattern-building-a-resilient-dead-letter-queue-4df45e5ace4c)
  - [How to use font from local files globally in Tailwind CSS ?](https://www.geeksforgeeks.org/how-to-use-font-from-local-files-globally-in-tailwind-css/?itm_source=auth&itm_medium=contributions&itm_campaign=articles)
  - [Difference between CSS Variables and Preprocessor](https://www.geeksforgeeks.org/difference-between-css-variables-and-preprocessor/?itm_source=auth&itm_medium=contributions&itm_campaign=articles)
  - [Can a CSS class inherit one or more other classes ?](https://www.geeksforgeeks.org/difference-between-css-variables-and-preprocessor/?itm_source=auth&itm_medium=contributions&itm_campaign=articles)
